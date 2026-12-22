@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Name Garden</title>
+<style>
+body{margin:0;background:#14233c;color:#eef3e8;font-family:Georgia,serif;text-align:center;padding:24px}
+h1{font-weight:400;font-size:2.4rem;margin:8px 0}
+input,button{font:inherit;padding:10px 14px;border-radius:6px;border:2px solid #9fd8b5}
+input{background:transparent;color:inherit;width:min(320px,80%)}
+button{background:#9fd8b5;color:#14233c;cursor:pointer}
+canvas{display:block;margin:20px auto;width:min(480px,100%);border-bottom:6px solid #7a5a43}
+</style>
+</head>
+<body>
+<h1>Name Garden</h1>
+<p>Every name grows its own plant. Type yours.</p>
+<input id="name" maxlength="30" aria-label="Your name" value="Aditi">
+<button id="save">Save picture</button>
+<canvas id="c" width="960" height="960" role="img" aria-label="Plant grown from the name"></canvas>
+<script src="garden.js"></script>
+</body>
+</html>
